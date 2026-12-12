@@ -115,8 +115,8 @@ const About = ({ sectionId = "about" }) => (
               Let&apos;s Work Together
             </a>
             <a
-              href="/Geetaish.pdf"
-              download="Geetaish.pdf"
+              href="/Resume.pdf"
+              download="Resume.pdf"
               className="hero__btn-primary"
             >
               View My Resume (PDF) →

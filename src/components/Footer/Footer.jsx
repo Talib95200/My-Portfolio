@@ -36,7 +36,7 @@ const Footer = () => {
                 {/* <source srcSet={logoWebp} type="image/webp" /> */}
                 <img
                   src={logoImg}
-                  alt="Geetaish Logo"
+                  alt="Talib Logo"
                   className="footer__logo-img"
                   width="2172"
                   height="724"
